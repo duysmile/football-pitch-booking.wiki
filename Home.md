@@ -14,3 +14,5 @@ Phía người thuê:
 - Xem các thông tin liên quan đến sân như trạng thái đã được đặt hay chưa, địa chỉ, loại sân, ...
 - Đặt sân: chọn sân -> chọn giờ -> điền thông tin: email, sdt -> xác thực bằng code gửi qua email (hoặc sdt) -> hoàn tất đặt sân (-> thanh toán online).
 - Trước giờ đặt 2 tiếng thì tự động gửi email nhắc nhở.
+
+![](https://i.ibb.co/gVPHdHG/Screen-Shot-2020-06-16-at-20-16-25.png)
